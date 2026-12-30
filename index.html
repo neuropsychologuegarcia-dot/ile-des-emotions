@@ -1593,7 +1593,7 @@ document.addEventListener('input',e=>{if(e.target.id=='txt'){S.draft=e.target.va
 document.addEventListener('visibilitychange',()=>{if(document.hidden){hush();cQuiet(.2)}});
 /* ===== accès : un code de 12 mois, même format signé que NeuroQuête, type 11 (9 = Neurowatt, 10 = laissé libre pour Neuroclock) =====
    Gardé à part des îles : la fin de l'accès n'efface rien. MODE : apercu = la version de Sophie, jamais bloquée ; vente = il faut un code. */
-const MODE='vente',ACHAT='',PRIX='14,90 €',TYPES=[11,14],API='https://neuroquete-acces.neuropsychologue-garcia.workers.dev',PK='uyXZdWh6hIUXddH6llxClPlMTbNWJMI0lRwxG4VqoaQ=',CGV='https://sophiegarcia38200.wixsite.com/neuropsychologue/cgv',KA='ile-emotions-acces';
+const MODE='vente',ACHAT='https://payhip.com/b/m6Gxl',PRIX='14,90 €',TYPES=[11,14],API='https://neuroquete-acces.neuropsychologue-garcia.workers.dev',PK='uyXZdWh6hIUXddH6llxClPlMTbNWJMI0lRwxG4VqoaQ=',CGV='https://sophiegarcia38200.wixsite.com/neuropsychologue/cgv',KA='ile-emotions-acces';
 let SIM='',ac0={};
 const lireA=()=>{try{return JSON.parse(localStorage.getItem(KA))||{}}catch(e){return ac0}},ecrireA=a=>{ac0=a;try{localStorage.setItem(KA,JSON.stringify(a))}catch(e){}};
 /* l'heure ne revient jamais en arrière, même si l'horloge de l'appareil est reculée */
